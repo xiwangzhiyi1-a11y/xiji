@@ -1,0 +1,27 @@
+
+对Person类进行构造方法定义，
+//定义Person类
+public class Person {
+public String name;
+public String sex;
+public int age;
+/*无参构造方法定义，输出“无参构造方法”语句(此构造方法不是默认构造方法)*/
+public Person(){
+System. out. println("无参构造方法");
+}
+//有参构造方法定义，输出传递的参数值
+public Person(String name, String sex, int age){
+this. name= name;
+this. sex= sex;
+this. age= age;
+System. out. println("有参构造方法");
+System. out. println("姓名为:"+ name+"\n性别为:"+ sex+"\n年龄为:"+ age);
+}
+public static void main(String args[]){
+System. out. println("******* Person类构造方法测试********");
+//创建Person类对象p1,自动调用Person中的无参构造方法
+Person p1= new Person();
+/*创建Person类对象p2,自动调用Person中的有参构造方法，并进行参数传递*/
+Person p2= new Person("张丽","女",20);
+}
+}
